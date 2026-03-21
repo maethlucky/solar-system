@@ -10,24 +10,30 @@
 
     <%-include("partials/nav.ejs")%>
 
-    <div class="container-fluid m-5 row">
-        <div class="card p-4 col">
-            <h2><%=planetName%></h2>
-            <%=planetInfo.description%>
-            <div class="m-2">Distance From Sun: <%=planetInfo.distanceFromSun%></div>
-            <div class="m-2">Year Length: <%=planetInfo.yearLength%></div>
-            <div class="m-2">Radius: <%=planetInfo.radius%> miles</div>
-            <div class="m-2">Day Length: <%=planetInfo.oneEarthDay%></div>
-            <div class="m-2">Moons: <%=planetInfo.moons%></div>
-            <a href="<%=planetInfo.websiteLink%>">Additional Info</a>
+        <div class="container-fluid px-5 my-5">
+            <div class="row">
+                <div class="col">
+                    <div class="card p-4">
+                        <h2>
+                            <%=planetName%>
+                        </h2>
+                        <%=planetInfo.description%>
+                            <div class="m-2">Distance From Sun: <%=planetInfo.distanceFromSun%></div>
+                            <div class="m-2">Year Length: <%=planetInfo.yearLength%></div>
+                            <div class="m-2">Radius: <%=planetInfo.radius%> miles</div>
+                            <div class="m-2">Day Length: <%=planetInfo.oneEarthDay%></div>
+                            <div class="m-2">Moons: <%=planetInfo.moons%></div>
+                            <a href="<%=planetInfo.websiteLink%>">Additional Info</a>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <img class="img-fluid" src="<%=planetInfo.image%>" alt="planetImage">
+                </div>
+            </div>
         </div>
 
-        <div class="col card">
-            <img src="<%=planetInfo.image%>" alt="planetImage">
-        </div>
-    </div>
-
-    <%-include("partials/footer.ejs")%>
+        <%-include("partials/footer.ejs")%>
 </body>
 
 </html>

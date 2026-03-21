@@ -45,7 +45,15 @@ app.get("/comet", (req, res) => {
 });
 
 app.get("/nasa", async (req, res) => {
-    const response = await fetch('https://api.nasa.gov/planetary/apod?api_key=9mUzIkhlZCZaOoMfspg7jMmwZCZ4LiRHtkgkambD&date=2026-03-11');
+    let date = new Date();
+
+    let day = date.getDate();
+    let month = date.getMonth() + 1;
+    let year = date.getFullYear();
+
+    console.log(day);
+
+    const response = await fetch(`https://api.nasa.gov/planetary/apod?api_key=9mUzIkhlZCZaOoMfspg7jMmwZCZ4LiRHtkgkambD&date=${year}-${month}-${day}`);
     const data = await response.json();
     console.log(data);
 

@@ -10,15 +10,19 @@
 
     <%-include("partials/nav.ejs")%>
 
-    <div class="container-fluid m-5 row">
-        <div class="card p-4 col">
-            <h2>Comets</h2>
-            <%=cometInfo.def%>
-            <a href="<%=cometInfo.link%>">Additional Info</a>
-        </div>
-
-        <div class="col card">
-            <img src="<%=cometInfo.image%>" alt="planetImage">
+    <div class="container-fluid px-5 my-5">
+        <div class="row">
+            <div class="col">
+                <div class="card p-4">
+                    <h2>Comets</h2>
+                    <%=cometInfo.def%>
+                    <a href="<%=cometInfo.link%>">Additional Info</a>
+                </div>
+            </div>
+            
+            <div class="col">
+                <img class="img-fluid" src="<%=cometInfo.image%>" alt="cometImage">
+            </div>
         </div>
     </div>
 
